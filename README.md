@@ -1,20 +1,20 @@
-## Hai, saya Dhaifina Aisyah! 👋
+## Hi, I'm Dhaifina Aisyah! 👋
 
-Saya baru sahaja memulakan perjalanan saya di GitHub dan sedang teruja untuk meneroka dunia teknologi dan pengaturcaraan.
+I just started my journey on GitHub and am excited to explore the world of technology and programming.
 
-## 👩‍💻 Tentang Saya
-- 🔭 Saya kini sedang belajar: Asas Git, GitHub dan Markdown.
-- 🌱 Matlamat saya: Meningkatkan kemahiran teknikal dan mula membina projek sendiri.
-- ⚡ Fakta menarik: Saya suka membaca novel dan bersukan !
+## 👩‍💻 About Me
+- 🔭 I’m currently learning: The basics of Git, GitHub, and Markdown.
+- 🌱 My goal: To improve my technical skills and start building my own projects.
+- ⚡ Fun fact: I love reading novels and playing sports!
 
-## 🛠️ Kemahiran
+## 🛠️ Skills
 - Markdown
-- JAVA
+- Java
 
-## 📫 Hubungi Saya
-- E-mel:dhaifinaaisyah@graduate.utm.my
+## 📫 Contact Me
+- Email: dhaifinaaisyah@graduate.utm.my
 - LinkedIn: https://github.com/dhaifina-aisyah
--
+
 
 <!--
 **dhaifina-aisyah/dhaifina-aisyah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
